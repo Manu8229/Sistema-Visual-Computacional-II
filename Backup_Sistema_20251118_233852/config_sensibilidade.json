@@ -1,0 +1,11 @@
+{
+  "sensibilidade": 1.3,
+  "margem_bordas": 0,
+  "versao_config": "2.0",
+  "ultima_atualizacao": "2025-11-18T23:28:03.916224",
+  "performance": {
+    "buffer_size": 1024,
+    "num_threads": 4,
+    "cache_size": 100
+  }
+}

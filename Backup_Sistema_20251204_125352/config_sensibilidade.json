@@ -1,0 +1,14 @@
+{
+  "sensibilidade": 8.0,
+  "margem_bordas": 0,
+  "versao_config": "2.2",
+  "ultima_atualizacao": "2025-12-04T07:22:24.716077",
+  "performance": {
+    "buffer_size": 1024,
+    "num_threads": 4,
+    "cache_size": 100
+  },
+  "modo_deteccao": "hibrido",
+  "ssim_minimo_aprovacao": 0.92,
+  "diff_maxima_aprovacao": 3.0
+}

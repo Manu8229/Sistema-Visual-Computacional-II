@@ -1,0 +1,12 @@
+{
+  "model_path": "artifacts\\gradient_autoencoder.pt",
+  "threshold": 0.003,
+  "roi_size": 512,
+  "normalization": "minmax",
+  "strategy": "percentile",
+  "percentile": 99.5,
+  "std_factor": 4.0,
+  "mean_error": 0.00027312444096120697,
+  "std_error": 1.4754915625170466e-05,
+  "latent_dim": 256
+}

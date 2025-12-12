@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# Cache do sistema
+cache/
+*.cache
+
+# Imagens grandes (manter estrutura mas não as imagens)
+Imagens_Teste/*.png
+Imagens_Teste/*.jpg
+Imagens_Teste/*.bmp
+Resultados_Inspecao/*.png
+Resultados_Inspecao/*.jpg
+
+# Dataset YOLO (imagens grandes)
+dataset_yolo/images/train/*.png
+dataset_yolo/images/train/*.jpg
+dataset_yolo/images/val/*.png
+dataset_yolo/images/val/*.jpg
+dataset_yolo/images/test/*.png
+dataset_yolo/images/test/*.jpg
+
+# Modelos treinados (muito grandes)
+artifacts/*.pt
+artifacts/*.pth
+runs/
+
+# Backups de config
+config_backups/
+
+# VS Code
+.vscode/
+
+# Outros
+*.log
+.DS_Store
+Thumbs.db

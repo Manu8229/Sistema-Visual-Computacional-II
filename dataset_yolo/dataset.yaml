@@ -1,0 +1,18 @@
+# Dataset YOLO para Detecção de Defeitos em Mancais
+# Gerado automaticamente por yolo_dataset_helper.py
+
+path: C:\Users\dw\Desktop\Sistema Visual computacional\dataset_yolo
+train: images/train
+val: images/val
+test: images/test
+
+# Classes de defeitos
+names:
+  0: risco
+  1: poro
+  2: sujeira
+  3: amassado
+  4: trinca
+  5: corrosao
+  6: rebarbas
+  7: deformacao

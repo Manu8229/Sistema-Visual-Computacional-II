@@ -1,0 +1,21 @@
+{
+  "adaptive_thresholds": {
+    "ssim_min": 0.75,
+    "defect_max": 8.0,
+    "quality_score_max": 20.0
+  },
+  "stats": {
+    "total_processed": 8,
+    "false_positives": 7,
+    "false_negatives": 1,
+    "accuracy": 0.0,
+    "last_calibration": null
+  },
+  "history_summary": {
+    "total_samples": 13,
+    "date_range": {
+      "start": "2025-12-04T13:24:31.005293",
+      "end": "2025-12-04T13:24:31.009261"
+    }
+  }
+}

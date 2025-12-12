@@ -1,0 +1,73 @@
+O problema principal está na lógica de decisão que mistura vários critérios (SSIM, porcentagem de defeito, score combinado, sistema adaptativo, limites por detector, modo similaridade/híbrido e uso de autoencoder) de forma inconsistente, o que faz peças claramente boas às vezes serem reprovadas e vice‑versa.[1]
+
+## Onde a aprovação/reprovação quebra
+
+- A função central de decisão é detect_defects_optimized (e, para Gradient+Shape, detect_defects_with_shape), que retorna (approved, defect_percentage, diff_mask). É essa função que define se a peça é aprovada ou não.[1]
+- No modo "similaridade", a aprovação depende apenas de ssim_score >= ssim_min e defect_percentage <= diff_max, o que é uma regra clara e direta.[1]
+- No modo "hibrido", além de SSIM e defect_percentage, há:
+  - quality_score calculado com vários pesos (SSIM, diferença visual, detectores, defeitos combinados);
+  - quality_threshold derivado da sensibilidade e depois forçado a no mínimo 32, o que pode ficar incoerente com a escala de quality_score;[1]
+  - um “ajuste” do score pelo sistema adaptativo (adaptive_checker) se existir;
+  - checagem de limites individuais por detector (scratches, poros, sujeiras, cantos);
+  - uma “margem de tolerância” que pode forçar aprovação mesmo com score acima do threshold (quality_score <= score_threshold * 1.35).[1]
+
+Esse conjunto de critérios, com thresholds parcialmente “hardcoded” e parcialmente configuráveis, torna a fronteira entre aprovado e reprovado pouco previsível.[1]
+
+## Melhorias recomendadas na lógica de aprovação
+
+1. *Separar claramente os modos de decisão*
+   - Definir três caminhos distintos:
+     - Modo autoencoder: aprovado se inspection_result.approved (e opcionalmente validar com um limite simples de erro, por exemplo inspection_result.error * 100 <= limite_autoencoder).[1]
+     - Modo similaridade: manter exatamente a regra atual (SSIM + defect_percentage), sem envolver quality_score.[1]
+     - Modo hibrido: usar um único score composto + limites por detector, sem “jeitinho” de reaprovar via multiplicador (* 1.35).[1]
+
+2. *Simplificar o modo híbrido*
+   - Definir algo como:
+     - Critério duro 1: ssim_score >= ssim_threshold.
+     - Critério duro 2: defect_percentage <= diff_threshold.
+     - Critério duro 3: nenhum detector individual acima do seu limite (detector_limits).[1]
+     - Critério composto: quality_score <= score_threshold onde:
+       - quality_score é normalizado para ficar na faixa 0–100 com pesos bem documentados;
+       - score_threshold é definido diretamente em função da sensibilidade (por exemplo, score_threshold = 100 - sensibilidade * 4, sem forçar mínimo 32, ou calibrado empiricamente).[1]
+   - Remover a regra:
+     python
+     if (not score_ok and ssim_ok and diff_ok and detector_ok and adaptive_approved and quality_score <= score_threshold * 1.35):
+         score_ok = True
+     
+     porque ela mascara problemas de calibração do score e gera casos “quase ruins” aprovados.[1]
+
+3. *Tornar a decisão do sistema adaptativo opcional e clara*
+   - Se o sistema adaptativo (adaptive_checker) existir, decidir:
+     - Ou ele substitui o quality_score (logar explicitamente: “Score adaptativo substituiu score clássico”).
+     - Ou ele é apenas um veto: se adaptive_approved == False, reprova sempre, mas nunca força aprovação.[1]
+   - Em qualquer caso, evitar recalcular quality_score por diferença absoluta e misturar os dois scores sem critério claro.[1]
+
+4. *Garantir consistência entre processamento em lote, remoto e UI*
+   - A mesma função de decisão (detect_defects_optimized / detect_defects_with_shape / autoencoder) deve ser usada:
+     - no processamento assíncrono de pares (funções processar_par_assincrono / processar_gradient_principal);
+     - no monitoramento remoto (process_remote_pair);
+     - na inspeção manual (quando mostra NORMAL+SHAPE e atualiza atualizar_status_visual).[1]
+   - Hoje há trechos que chamam detect_defects_with_shape em alguns fluxos e detect_defects_optimized em outros, além de caminhos só com autoencoder; isso precisa ser unificado atrás de uma função de alto nível, por exemplo:
+     python
+     def decidir_aprovacao(self, img_gradient, img_shape, referencias) -> (bool, float, mask):
+         # escolhe internamente se usa autoencoder, similaridade ou híbrido
+     
+     e todos os pontos de decisão chamam essa função única.[1]
+
+## Ajustes práticos que tendem a resolver “desconfiguração”
+
+- Revisar no DEFAULT_DEFECT_LIMITS e em self.defect_limits:
+  - ssim_minimo_aprovacao e diff_maxima_aprovacao para valores coerentes com a realidade das referências; se as referências entre si têm SSIM típico de $$0.90–0.95$$ e diferença de 1–2%, os thresholds de aprovação não devem ser mais rigorosos do que isso.[1]
+  - Limites de per_detector para que não fiquem tão baixos que uma sujeira mínima já gatilhe reprovação, nem tão altos que defeitos graves passem.[1]
+- Desativar temporariamente o sistema adaptativo (adaptive_checker) enquanto calibra SSIM, defect_percentage e quality_score, para isolar a origem das reprovações erradas.[1]
+- Usar calcular_baseline_referencias() para obter média/variância de SSIM e diferença entre as próprias referências, e a partir disso ajustar:
+  - faixa “normal” de SSIM (por ex., média − 2 desvios padrão como limite mínimo aceitável);
+  - faixa “normal” de diferença visual.[1]
+
+## Como posso te ajudar a deixar “funcional”
+
+Se quiser, pode mandar:
+- Em que modo_deteccao está rodando hoje (similaridade, hibrido ou autoencoder);
+- 2–3 exemplos concretos (paths + logs de console) de peças que deveriam ser aprovadas mas estão sendo reprovadas, ou o contrário.
+
+Com isso, dá para propor patches específicos no código (trechos exatos de detect_defects_optimized, detect_defects_with_shape e da configuração de limites) já calibrados para o teu caso, mantendo toda a infra de cache, GPU, UI e PLC intacta.[1]

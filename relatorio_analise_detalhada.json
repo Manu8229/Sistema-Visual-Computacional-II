@@ -1,0 +1,1527 @@
+{
+  "data_analise": "2025-12-08T19:09:44.059226",
+  "referencias": [
+    {
+      "caminho": "c:\\Users\\dw\\Desktop\\Sistema Visual computacional\\Imagens Gradienty Aprovadas std\\251128_133625_0000000002_&Cam2Img.GradientY_sem_fundo.png",
+      "nome": "251128_133625_0000000002_&Cam2Img.GradientY_sem_fundo.png",
+      "dimensoes": {
+        "largura": 2432,
+        "altura": 2040,
+        "total_pixels": 4961280
+      },
+      "intensidade": {
+        "media": 49.40417493066305,
+        "desvio_padrao": 68.3964934409982,
+        "minimo": 0,
+        "maximo": 227,
+        "mediana": 0.0,
+        "contraste": 227
+      },
+      "distribuicao_pixels": {
+        "muito_escuros_pct": 64.01914425309597,
+        "escuros_pct": 1.2060798826109391,
+        "medios_pct": 27.615353295923633,
+        "claros_pct": 7.1591403831269345,
+        "muito_claros_pct": 0.00028218524251805984
+      },
+      "defeitos_detectados": {
+        "bordas_pct": 0.2569498194014448,
+        "arranhoes_pct": 71.50221313854489,
+        "poros_pct": 35.75794956140351,
+        "sujeira_pct": 64.02712606424149,
+        "total_defeitos_pct": 171.54423858359132
+      },
+      "textura": {
+        "variacao_local": 57.854646074244215,
+        "gradiente_medio": 3.846386292337746,
+        "gradiente_max": 368.1439935677343,
+        "uniformidade": 0.014409949990487819,
+        "entropia": 3.449204444885254
+      }
+    },
+    {
+      "caminho": "c:\\Users\\dw\\Desktop\\Sistema Visual computacional\\Imagens Gradienty Aprovadas std\\251128_150337_0000000001_&Cam2Img.GradientY_sem_fundo.png",
+      "nome": "251128_150337_0000000001_&Cam2Img.GradientY_sem_fundo.png",
+      "dimensoes": {
+        "largura": 2432,
+        "altura": 2040,
+        "total_pixels": 4961280
+      },
+      "intensidade": {
+        "media": 46.60650920730134,
+        "desvio_padrao": 64.86174499644166,
+        "minimo": 0,
+        "maximo": 218,
+        "mediana": 0.0,
+        "contraste": 218
+      },
+      "distribuicao_pixels": {
+        "muito_escuros_pct": 64.21854843911248,
+        "escuros_pct": 2.138641640866873,
+        "medios_pct": 29.737124290505673,
+        "claros_pct": 3.9056856295149642,
+        "muito_claros_pct": 0.0
+      },
+      "defeitos_detectados": {
+        "bordas_pct": 0.20567272961816305,
+        "arranhoes_pct": 70.99321142930857,
+        "poros_pct": 35.50063693240454,
+        "sujeira_pct": 64.23429034442725,
+        "total_defeitos_pct": 170.9338114357585
+      },
+      "textura": {
+        "variacao_local": 54.57213929723978,
+        "gradiente_medio": 3.469183272147834,
+        "gradiente_max": 268.26852219371546,
+        "uniformidade": 0.015183320758568233,
+        "entropia": 3.446056842803955
+      }
+    },
+    {
+      "caminho": "c:\\Users\\dw\\Desktop\\Sistema Visual computacional\\Imagens Gradienty Aprovadas std\\251128_150342_0000000002_&Cam2Img.GradientY_sem_fundo.png",
+      "nome": "251128_150342_0000000002_&Cam2Img.GradientY_sem_fundo.png",
+      "dimensoes": {
+        "largura": 2432,
+        "altura": 2040,
+        "total_pixels": 4961280
+      },
+      "intensidade": {
+        "media": 48.79633683243034,
+        "desvio_padrao": 68.12992821344942,
+        "minimo": 0,
+        "maximo": 231,
+        "mediana": 0.0,
+        "contraste": 231
+      },
+      "distribuicao_pixels": {
+        "muito_escuros_pct": 64.28050825593395,
+        "escuros_pct": 1.6291561855005159,
+        "medios_pct": 26.655701754385962,
+        "claros_pct": 7.434553179824562,
+        "muito_claros_pct": 8.062435500515996e-05
+      },
+      "defeitos_detectados": {
+        "bordas_pct": 0.23397187822497423,
+        "arranhoes_pct": 70.9819844878741,
+        "poros_pct": 35.49309855521156,
+        "sujeira_pct": 64.28730085784314,
+        "total_defeitos_pct": 170.99635577915376
+      },
+      "textura": {
+        "variacao_local": 56.90655151158646,
+        "gradiente_medio": 3.74149930563122,
+        "gradiente_max": 319.1269339933563,
+        "uniformidade": 0.014465514804417911,
+        "entropia": 3.447399377822876
+      }
+    },
+    {
+      "caminho": "c:\\Users\\dw\\Desktop\\Sistema Visual computacional\\Imagens Gradienty Aprovadas std\\251128_150416_0000000001_&Cam2Img.GradientY_sem_fundo.png",
+      "nome": "251128_150416_0000000001_&Cam2Img.GradientY_sem_fundo.png",
+      "dimensoes": {
+        "largura": 2432,
+        "altura": 2040,
+        "total_pixels": 4961280
+      },
+      "intensidade": {
+        "media": 47.20048515705624,
+        "desvio_padrao": 64.42422080897155,
+        "minimo": 0,
+        "maximo": 210,
+        "mediana": 0.0,
+        "contraste": 210
+      },
+      "distribuicao_pixels": {
+        "muito_escuros_pct": 63.40581462848297,
+        "escuros_pct": 1.9249064757481942,
+        "medios_pct": 33.27560629514964,
+        "claros_pct": 1.393672600619195,
+        "muito_claros_pct": 0.0
+      },
+      "defeitos_detectados": {
+        "bordas_pct": 0.2678542634158927,
+        "arranhoes_pct": 72.5767140737874,
+        "poros_pct": 36.292751064241486,
+        "sujeira_pct": 63.420165763673886,
+        "total_defeitos_pct": 172.55748516511866
+      },
+      "textura": {
+        "variacao_local": 55.35406152601064,
+        "gradiente_medio": 3.6329341496653473,
+        "gradiente_max": 231.36551169091732,
+        "uniformidade": 0.015284859149027436,
+        "entropia": 3.474667549133301
+      }
+    },
+    {
+      "caminho": "c:\\Users\\dw\\Desktop\\Sistema Visual computacional\\Imagens Gradienty Aprovadas std\\251128_150420_0000000002_&Cam2Img.GradientY_sem_fundo.png",
+      "nome": "251128_150420_0000000002_&Cam2Img.GradientY_sem_fundo.png",
+      "dimensoes": {
+        "largura": 2432,
+        "altura": 2040,
+        "total_pixels": 4961280
+      },
+      "intensidade": {
+        "media": 48.56541255482456,
+        "desvio_padrao": 67.71330819273773,
+        "minimo": 0,
+        "maximo": 230,
+        "mediana": 0.0,
+        "contraste": 230
+      },
+      "distribuicao_pixels": {
+        "muito_escuros_pct": 64.32880224458204,
+        "escuros_pct": 1.1740518575851393,
+        "medios_pct": 29.056594265995873,
+        "claros_pct": 5.440329914860681,
+        "muito_claros_pct": 0.00022171697626418988
+      },
+      "defeitos_detectados": {
+        "bordas_pct": 0.26114228586171306,
+        "arranhoes_pct": 70.91464299535603,
+        "poros_pct": 35.46127209107327,
+        "sujeira_pct": 64.33674374355004,
+        "total_defeitos_pct": 170.97380111584107
+      },
+      "textura": {
+        "variacao_local": 57.63264649187752,
+        "gradiente_medio": 3.780923384249523,
+        "gradiente_max": 254.78618486880328,
+        "uniformidade": 0.014553221585475774,
+        "entropia": 3.3928699493408203
+      }
+    },
+    {
+      "caminho": "c:\\Users\\dw\\Desktop\\Sistema Visual computacional\\Imagens Gradienty Aprovadas std\\251128_150454_0000000001_&Cam2Img.GradientY_sem_fundo.png",
+      "nome": "251128_150454_0000000001_&Cam2Img.GradientY_sem_fundo.png",
+      "dimensoes": {
+        "largura": 2432,
+        "altura": 2040,
+        "total_pixels": 4961280
+      },
+      "intensidade": {
+        "media": 46.64478058081785,
+        "desvio_padrao": 63.720510488214984,
+        "minimo": 0,
+        "maximo": 206,
+        "mediana": 0.0,
+        "contraste": 206
+      },
+      "distribuicao_pixels": {
+        "muito_escuros_pct": 63.62380272832817,
+        "escuros_pct": 1.2006175825593395,
+        "medios_pct": 34.378386222910216,
+        "claros_pct": 0.7971934662022704,
+        "muito_claros_pct": 0.0
+      },
+      "defeitos_detectados": {
+        "bordas_pct": 0.2513061145510836,
+        "arranhoes_pct": 72.12279895510835,
+        "poros_pct": 36.065531475748195,
+        "sujeira_pct": 63.640995872033024,
+        "total_defeitos_pct": 172.08063241744065
+      },
+      "textura": {
+        "variacao_local": 52.79284168855679,
+        "gradiente_medio": 3.3391653116096203,
+        "gradiente_max": 312.0833222073874,
+        "uniformidade": 0.015451052416870089,
+        "entropia": 3.3942055702209473
+      }
+    },
+    {
+      "caminho": "c:\\Users\\dw\\Desktop\\Sistema Visual computacional\\Imagens Gradienty Aprovadas std\\251128_150458_0000000002_&Cam2Img.GradientY_sem_fundo.png",
+      "nome": "251128_150458_0000000002_&Cam2Img.GradientY_sem_fundo.png",
+      "dimensoes": {
+        "largura": 2432,
+        "altura": 2040,
+        "total_pixels": 4961280
+      },
+      "intensidade": {
+        "media": 48.83310032894737,
+        "desvio_padrao": 66.80611589787739,
+        "minimo": 0,
+        "maximo": 220,
+        "mediana": 0.0,
+        "contraste": 220
+      },
+      "distribuicao_pixels": {
+        "muito_escuros_pct": 63.80375628869969,
+        "escuros_pct": 0.8706825657894737,
+        "medios_pct": 34.2469282120743,
+        "claros_pct": 1.0786127773477812,
+        "muito_claros_pct": 2.015608875128999e-05
+      },
+      "defeitos_detectados": {
+        "bordas_pct": 0.2632586751805986,
+        "arranhoes_pct": 71.94963799664603,
+        "poros_pct": 35.979283571981426,
+        "sujeira_pct": 63.811476070691434,
+        "total_defeitos_pct": 172.0036563144995
+      },
+      "textura": {
+        "variacao_local": 54.11709640494537,
+        "gradiente_medio": 3.4112138512083936,
+        "gradiente_max": 285.82861998057507,
+        "uniformidade": 0.014747932199893257,
+        "entropia": 3.3426666259765625
+      }
+    },
+    {
+      "caminho": "c:\\Users\\dw\\Desktop\\Sistema Visual computacional\\Imagens Gradienty Aprovadas std\\251128_150537_0000000001_&Cam2Img.GradientY_sem_fundo.png",
+      "nome": "251128_150537_0000000001_&Cam2Img.GradientY_sem_fundo.png",
+      "dimensoes": {
+        "largura": 2432,
+        "altura": 2040,
+        "total_pixels": 4961280
+      },
+      "intensidade": {
+        "media": 47.8456837751548,
+        "desvio_padrao": 65.12817820968858,
+        "minimo": 0,
+        "maximo": 220,
+        "mediana": 0.0,
+        "contraste": 220
+      },
+      "distribuicao_pixels": {
+        "muito_escuros_pct": 63.16756965944273,
+        "escuros_pct": 2.7045036764705883,
+        "medios_pct": 31.483649380804952,
+        "claros_pct": 2.644236971104231,
+        "muito_claros_pct": 4.031217750257998e-05
+      },
+      "defeitos_detectados": {
+        "bordas_pct": 0.25088283668730654,
+        "arranhoes_pct": 73.03010513415893,
+        "poros_pct": 36.52321578302374,
+        "sujeira_pct": 63.186375290247675,
+        "total_defeitos_pct": 172.99057904411765
+      },
+      "textura": {
+        "variacao_local": 55.61029174538885,
+        "gradiente_medio": 3.644718770263872,
+        "gradiente_max": 317.1655719021218,
+        "uniformidade": 0.015122146520187786,
+        "entropia": 3.5372519493103027
+      }
+    },
+    {
+      "caminho": "c:\\Users\\dw\\Desktop\\Sistema Visual computacional\\Imagens Gradienty Aprovadas std\\251128_150541_0000000002_&Cam2Img.GradientY_sem_fundo.png",
+      "nome": "251128_150541_0000000002_&Cam2Img.GradientY_sem_fundo.png",
+      "dimensoes": {
+        "largura": 2432,
+        "altura": 2040,
+        "total_pixels": 4961280
+      },
+      "intensidade": {
+        "media": 48.84598430243808,
+        "desvio_padrao": 67.57057766176233,
+        "minimo": 0,
+        "maximo": 231,
+        "mediana": 0.0,
+        "contraste": 231
+      },
+      "distribuicao_pixels": {
+        "muito_escuros_pct": 64.13125241873065,
+        "escuros_pct": 0.889468040505676,
+        "medios_pct": 29.508977521929825,
+        "claros_pct": 5.469898897058824,
+        "muito_claros_pct": 0.00040312177502579977
+      },
+      "defeitos_detectados": {
+        "bordas_pct": 0.25289844556243546,
+        "arranhoes_pct": 71.30405863003097,
+        "poros_pct": 35.656665215428276,
+        "sujeira_pct": 64.1398389125387,
+        "total_defeitos_pct": 171.35346120356039
+      },
+      "textura": {
+        "variacao_local": 58.45790834007898,
+        "gradiente_medio": 3.9144177396877207,
+        "gradiente_max": 331.26726370107866,
+        "uniformidade": 0.014583514301610435,
+        "entropia": 3.460693597793579
+      }
+    },
+    {
+      "caminho": "c:\\Users\\dw\\Desktop\\Sistema Visual computacional\\Imagens Gradienty Aprovadas std\\251128_150615_0000000001_&Cam2Img.GradientY_sem_fundo.png",
+      "nome": "251128_150615_0000000001_&Cam2Img.GradientY_sem_fundo.png",
+      "dimensoes": {
+        "largura": 2432,
+        "altura": 2040,
+        "total_pixels": 4961280
+      },
+      "intensidade": {
+        "media": 46.61310246549277,
+        "desvio_padrao": 64.56726678619796,
+        "minimo": 0,
+        "maximo": 212,
+        "mediana": 0.0,
+        "contraste": 212
+      },
+      "distribuicao_pixels": {
+        "muito_escuros_pct": 63.74421520252837,
+        "escuros_pct": 4.609757965686274,
+        "medios_pct": 27.39264867131063,
+        "claros_pct": 4.253378160474716,
+        "muito_claros_pct": 0.0
+      },
+      "defeitos_detectados": {
+        "bordas_pct": 0.2911748581011352,
+        "arranhoes_pct": 71.91041424793602,
+        "poros_pct": 35.96271526702786,
+        "sujeira_pct": 63.761509126676984,
+        "total_defeitos_pct": 171.925813499742
+      },
+      "textura": {
+        "variacao_local": 56.57712331623227,
+        "gradiente_medio": 3.764093169192172,
+        "gradiente_max": 264.6998299961675,
+        "uniformidade": 0.01525151266806354,
+        "entropia": 3.514270544052124
+      }
+    },
+    {
+      "caminho": "c:\\Users\\dw\\Desktop\\Sistema Visual computacional\\Imagens Gradienty Aprovadas std\\251128_150619_0000000002_&Cam2Img.GradientY_sem_fundo.png",
+      "nome": "251128_150619_0000000002_&Cam2Img.GradientY_sem_fundo.png",
+      "dimensoes": {
+        "largura": 2432,
+        "altura": 2040,
+        "total_pixels": 4961280
+      },
+      "intensidade": {
+        "media": 49.29200972329721,
+        "desvio_padrao": 68.34045424205438,
+        "minimo": 0,
+        "maximo": 220,
+        "mediana": 0.0,
+        "contraste": 220
+      },
+      "distribuicao_pixels": {
+        "muito_escuros_pct": 63.89133449432405,
+        "escuros_pct": 2.56296762125903,
+        "medios_pct": 25.704032023993804,
+        "claros_pct": 7.841645704334366,
+        "muito_claros_pct": 2.015608875128999e-05
+      },
+      "defeitos_detectados": {
+        "bordas_pct": 0.34892205237358104,
+        "arranhoes_pct": 71.76845491486068,
+        "poros_pct": 35.88924632352941,
+        "sujeira_pct": 63.8975224135707,
+        "total_defeitos_pct": 171.90414570433438
+      },
+      "textura": {
+        "variacao_local": 61.73281366778918,
+        "gradiente_medio": 4.595037612609492,
+        "gradiente_max": 241.8677324489565,
+        "uniformidade": 0.01442159574711163,
+        "entropia": 3.5477375984191895
+      }
+    },
+    {
+      "caminho": "c:\\Users\\dw\\Desktop\\Sistema Visual computacional\\Imagens Gradienty Aprovadas std\\251128_150707_0000000001_&Cam2Img.GradientY_sem_fundo.png",
+      "nome": "251128_150707_0000000001_&Cam2Img.GradientY_sem_fundo.png",
+      "dimensoes": {
+        "largura": 2432,
+        "altura": 2040,
+        "total_pixels": 4961280
+      },
+      "intensidade": {
+        "media": 46.477007949561404,
+        "desvio_padrao": 63.587901434951355,
+        "minimo": 0,
+        "maximo": 210,
+        "mediana": 0.0,
+        "contraste": 210
+      },
+      "distribuicao_pixels": {
+        "muito_escuros_pct": 63.862430663054695,
+        "escuros_pct": 0.8203931243550051,
+        "medios_pct": 34.7610294117647,
+        "claros_pct": 0.5561468008255934,
+        "muito_claros_pct": 0.0
+      },
+      "defeitos_detectados": {
+        "bordas_pct": 0.2810363454592363,
+        "arranhoes_pct": 71.68861664731682,
+        "poros_pct": 35.84847055598555,
+        "sujeira_pct": 63.87851522187823,
+        "total_defeitos_pct": 171.69663877063982
+      },
+      "textura": {
+        "variacao_local": 51.18820340670155,
+        "gradiente_medio": 3.1757983027295205,
+        "gradiente_max": 297.05891671518634,
+        "uniformidade": 0.015482775841650986,
+        "entropia": 3.3306217193603516
+      }
+    },
+    {
+      "caminho": "c:\\Users\\dw\\Desktop\\Sistema Visual computacional\\Imagens Gradienty Aprovadas std\\251128_150712_0000000002_&Cam2Img.GradientY_sem_fundo.png",
+      "nome": "251128_150712_0000000002_&Cam2Img.GradientY_sem_fundo.png",
+      "dimensoes": {
+        "largura": 2432,
+        "altura": 2040,
+        "total_pixels": 4961280
+      },
+      "intensidade": {
+        "media": 48.27835639189887,
+        "desvio_padrao": 66.44655509031183,
+        "minimo": 0,
+        "maximo": 223,
+        "mediana": 0.0,
+        "contraste": 223
+      },
+      "distribuicao_pixels": {
+        "muito_escuros_pct": 64.07370678534572,
+        "escuros_pct": 0.9375806243550052,
+        "medios_pct": 33.89326947884417,
+        "claros_pct": 1.0953221749226008,
+        "muito_claros_pct": 0.00012093653250773995
+      },
+      "defeitos_detectados": {
+        "bordas_pct": 0.22790489551083593,
+        "arranhoes_pct": 71.39762319401444,
+        "poros_pct": 35.70447545794634,
+        "sujeira_pct": 64.08138625515996,
+        "total_defeitos_pct": 171.41138980263156
+      },
+      "textura": {
+        "variacao_local": 52.901370648647756,
+        "gradiente_medio": 3.2369507944415594,
+        "gradiente_max": 288.08679247754486,
+        "uniformidade": 0.014826554131059573,
+        "entropia": 3.3124642372131348
+      }
+    },
+    {
+      "caminho": "c:\\Users\\dw\\Desktop\\Sistema Visual computacional\\Imagens Gradienty Aprovadas std\\251128_150832_0000000001_&Cam2Img.GradientY_sem_fundo.png",
+      "nome": "251128_150832_0000000001_&Cam2Img.GradientY_sem_fundo.png",
+      "dimensoes": {
+        "largura": 2432,
+        "altura": 2040,
+        "total_pixels": 4961280
+      },
+      "intensidade": {
+        "media": 46.526047511932404,
+        "desvio_padrao": 64.24075055981821,
+        "minimo": 0,
+        "maximo": 216,
+        "mediana": 0.0,
+        "contraste": 216
+      },
+      "distribuicao_pixels": {
+        "muito_escuros_pct": 63.79222700593395,
+        "escuros_pct": 2.206547503869969,
+        "medios_pct": 31.110459397574818,
+        "claros_pct": 2.8907660926212593,
+        "muito_claros_pct": 0.0
+      },
+      "defeitos_detectados": {
+        "bordas_pct": 0.22016495743034056,
+        "arranhoes_pct": 71.81013770639835,
+        "poros_pct": 35.90738680340557,
+        "sujeira_pct": 63.811576851135186,
+        "total_defeitos_pct": 171.74926631836945
+      },
+      "textura": {
+        "variacao_local": 56.048891929704396,
+        "gradiente_medio": 3.7006359481029505,
+        "gradiente_max": 287.7846417027844,
+        "uniformidade": 0.015327843279226469,
+        "entropia": 3.505998134613037
+      }
+    },
+    {
+      "caminho": "c:\\Users\\dw\\Desktop\\Sistema Visual computacional\\Imagens Gradienty Aprovadas std\\251128_150836_0000000002_&Cam2Img.GradientY_sem_fundo.png",
+      "nome": "251128_150836_0000000002_&Cam2Img.GradientY_sem_fundo.png",
+      "dimensoes": {
+        "largura": 2432,
+        "altura": 2040,
+        "total_pixels": 4961280
+      },
+      "intensidade": {
+        "media": 47.780646728263676,
+        "desvio_padrao": 67.14925374924583,
+        "minimo": 0,
+        "maximo": 216,
+        "mediana": 0.0,
+        "contraste": 216
+      },
+      "distribuicao_pixels": {
+        "muito_escuros_pct": 64.6664771994324,
+        "escuros_pct": 1.367530153508772,
+        "medios_pct": 29.25174551728586,
+        "claros_pct": 4.714247129772962,
+        "muito_claros_pct": 0.0
+      },
+      "defeitos_detectados": {
+        "bordas_pct": 0.26041666666666663,
+        "arranhoes_pct": 70.2233697755418,
+        "poros_pct": 35.11696578302374,
+        "sujeira_pct": 64.67498306888545,
+        "total_defeitos_pct": 170.27573529411768
+      },
+      "textura": {
+        "variacao_local": 58.518213390974005,
+        "gradiente_medio": 3.996009965858513,
+        "gradiente_max": 338.14789663695973,
+        "uniformidade": 0.01467367498519478,
+        "entropia": 3.3889455795288086
+      }
+    },
+    {
+      "caminho": "c:\\Users\\dw\\Desktop\\Sistema Visual computacional\\Imagens Gradienty Aprovadas tst\\251128_130840_0000000004_&Cam2Img.GradientY_sem_fundo.png",
+      "nome": "251128_130840_0000000004_&Cam2Img.GradientY_sem_fundo.png",
+      "dimensoes": {
+        "largura": 2432,
+        "altura": 2040,
+        "total_pixels": 4961280
+      },
+      "intensidade": {
+        "media": 52.141486874355,
+        "desvio_padrao": 68.71360284438258,
+        "minimo": 0,
+        "maximo": 219,
+        "mediana": 0.0,
+        "contraste": 219
+      },
+      "distribuicao_pixels": {
+        "muito_escuros_pct": 61.312645123839005,
+        "escuros_pct": 2.9717532572239422,
+        "medios_pct": 27.921967718008254,
+        "claros_pct": 7.793633900928793,
+        "muito_claros_pct": 0.0
+      },
+      "defeitos_detectados": {
+        "bordas_pct": 0.3780879127966976,
+        "arranhoes_pct": 76.87252080108358,
+        "poros_pct": 38.44554227941177,
+        "sujeira_pct": 61.32056646671826,
+        "total_defeitos_pct": 177.0167174600103
+      },
+      "textura": {
+        "variacao_local": 65.75975918733738,
+        "gradiente_medio": 5.105474428213327,
+        "gradiente_max": 306.36579443534487,
+        "uniformidade": 0.01434440280230874,
+        "entropia": 3.7678802013397217
+      }
+    },
+    {
+      "caminho": "c:\\Users\\dw\\Desktop\\Sistema Visual computacional\\Imagens Gradienty Aprovadas tst\\251128_130856_0000000005_&Cam2Img.GradientY_sem_fundo.png",
+      "nome": "251128_130856_0000000005_&Cam2Img.GradientY_sem_fundo.png",
+      "dimensoes": {
+        "largura": 2432,
+        "altura": 2040,
+        "total_pixels": 4961280
+      },
+      "intensidade": {
+        "media": 50.028354779411764,
+        "desvio_padrao": 66.18566139986618,
+        "minimo": 0,
+        "maximo": 210,
+        "mediana": 0.0,
+        "contraste": 210
+      },
+      "distribuicao_pixels": {
+        "muito_escuros_pct": 61.64812306501548,
+        "escuros_pct": 4.149796020381837,
+        "medios_pct": 29.311488164344684,
+        "claros_pct": 4.890592750257998,
+        "muito_claros_pct": 0.0
+      },
+      "defeitos_detectados": {
+        "bordas_pct": 0.35055469556243546,
+        "arranhoes_pct": 76.18364615583076,
+        "poros_pct": 38.09692256836945,
+        "sujeira_pct": 61.66670697884417,
+        "total_defeitos_pct": 176.2978303986068
+      },
+      "textura": {
+        "variacao_local": 61.96924480578145,
+        "gradiente_medio": 4.456537687851086,
+        "gradiente_max": 308.5741401997257,
+        "uniformidade": 0.014884128237546708,
+        "entropia": 3.7093305587768555
+      }
+    },
+    {
+      "caminho": "c:\\Users\\dw\\Desktop\\Sistema Visual computacional\\Imagens Gradienty Aprovadas tst\\251128_130900_0000000006_&Cam2Img.GradientY_sem_fundo.png",
+      "nome": "251128_130900_0000000006_&Cam2Img.GradientY_sem_fundo.png",
+      "dimensoes": {
+        "largura": 2432,
+        "altura": 2040,
+        "total_pixels": 4961280
+      },
+      "intensidade": {
+        "media": 52.202889576883386,
+        "desvio_padrao": 68.75070591533976,
+        "minimo": 0,
+        "maximo": 220,
+        "mediana": 0.0,
+        "contraste": 220
+      },
+      "distribuicao_pixels": {
+        "muito_escuros_pct": 61.26529847136223,
+        "escuros_pct": 3.00765125128999,
+        "medios_pct": 27.882542408410732,
+        "claros_pct": 7.844467556759546,
+        "muito_claros_pct": 4.031217750257998e-05
+      },
+      "defeitos_detectados": {
+        "bordas_pct": 0.3882465815273478,
+        "arranhoes_pct": 76.94173680985553,
+        "poros_pct": 38.482891511867905,
+        "sujeira_pct": 61.273985745614034,
+        "total_defeitos_pct": 177.0868606488648
+      },
+      "textura": {
+        "variacao_local": 66.37302301061204,
+        "gradiente_medio": 5.276784843822315,
+        "gradiente_max": 297.9295218671691,
+        "uniformidade": 0.014336772465267298,
+        "entropia": 3.776341438293457
+      }
+    },
+    {
+      "caminho": "c:\\Users\\dw\\Desktop\\Sistema Visual computacional\\Imagens Gradienty Aprovadas tst\\251128_131423_0000000001_&Cam2Img.GradientY_sem_fundo.png",
+      "nome": "251128_131423_0000000001_&Cam2Img.GradientY_sem_fundo.png",
+      "dimensoes": {
+        "largura": 2432,
+        "altura": 2040,
+        "total_pixels": 4961280
+      },
+      "intensidade": {
+        "media": 50.09289376934984,
+        "desvio_padrao": 65.18854664856792,
+        "minimo": 0,
+        "maximo": 217,
+        "mediana": 0.0,
+        "contraste": 217
+      },
+      "distribuicao_pixels": {
+        "muito_escuros_pct": 61.47742114938081,
+        "escuros_pct": 1.5992042376160989,
+        "medios_pct": 35.6765189628483,
+        "claros_pct": 1.2468556501547987,
+        "muito_claros_pct": 0.0
+      },
+      "defeitos_detectados": {
+        "bordas_pct": 0.3034096039731682,
+        "arranhoes_pct": 76.48239970330238,
+        "poros_pct": 38.245069820691434,
+        "sujeira_pct": 61.498363325593395,
+        "total_defeitos_pct": 176.52924245356039
+      },
+      "textura": {
+        "variacao_local": 55.812418619300544,
+        "gradiente_medio": 3.6805239755414068,
+        "gradiente_max": 227.49505489130968,
+        "uniformidade": 0.015108354098021826,
+        "entropia": 3.555022954940796
+      }
+    },
+    {
+      "caminho": "c:\\Users\\dw\\Desktop\\Sistema Visual computacional\\Imagens Gradienty Aprovadas tst\\251128_131427_0000000002_&Cam2Img.GradientY_sem_fundo.png",
+      "nome": "251128_131427_0000000002_&Cam2Img.GradientY_sem_fundo.png",
+      "dimensoes": {
+        "largura": 2432,
+        "altura": 2040,
+        "total_pixels": 4961280
+      },
+      "intensidade": {
+        "media": 50.11331410442467,
+        "desvio_padrao": 65.08620202465062,
+        "minimo": 0,
+        "maximo": 220,
+        "mediana": 0.0,
+        "contraste": 220
+      },
+      "distribuicao_pixels": {
+        "muito_escuros_pct": 61.53168134029928,
+        "escuros_pct": 0.9073263351393188,
+        "medios_pct": 36.83160394091847,
+        "claros_pct": 0.7293682275541796,
+        "muito_claros_pct": 2.015608875128999e-05
+      },
+      "defeitos_detectados": {
+        "bordas_pct": 0.28337445175438597,
+        "arranhoes_pct": 76.47254337590299,
+        "poros_pct": 38.23944627192982,
+        "sujeira_pct": 61.538534410474725,
+        "total_defeitos_pct": 176.53389851006193
+      },
+      "textura": {
+        "variacao_local": 54.38648964596863,
+        "gradiente_medio": 3.4369109046285553,
+        "gradiente_max": 244.0,
+        "uniformidade": 0.01513175170252624,
+        "entropia": 3.4857230186462402
+      }
+    },
+    {
+      "caminho": "c:\\Users\\dw\\Desktop\\Sistema Visual computacional\\Imagens Gradienty Aprovadas tst\\251128_131851_0000000001_&Cam2Img.GradientY_sem_fundo.png",
+      "nome": "251128_131851_0000000001_&Cam2Img.GradientY_sem_fundo.png",
+      "dimensoes": {
+        "largura": 2432,
+        "altura": 2040,
+        "total_pixels": 4961280
+      },
+      "intensidade": {
+        "media": 49.3409962751548,
+        "desvio_padrao": 64.37925984333326,
+        "minimo": 0,
+        "maximo": 208,
+        "mediana": 0.0,
+        "contraste": 208
+      },
+      "distribuicao_pixels": {
+        "muito_escuros_pct": 61.49588412667699,
+        "escuros_pct": 1.043843524251806,
+        "medios_pct": 36.978380579205364,
+        "claros_pct": 0.48189176986584104,
+        "muito_claros_pct": 0.0
+      },
+      "defeitos_detectados": {
+        "bordas_pct": 0.2581793408152735,
+        "arranhoes_pct": 76.43152573529412,
+        "poros_pct": 38.21971346104231,
+        "sujeira_pct": 61.51549600103199,
+        "total_defeitos_pct": 176.4249145381837
+      },
+      "textura": {
+        "variacao_local": 59.124860194739895,
+        "gradiente_medio": 3.888899863218217,
+        "gradiente_max": 181.2015452472743,
+        "uniformidade": 0.01529537046452156,
+        "entropia": 3.5450477600097656
+      }
+    },
+    {
+      "caminho": "c:\\Users\\dw\\Desktop\\Sistema Visual computacional\\Imagens Gradienty Aprovadas tst\\251128_131855_0000000002_&Cam2Img.GradientY_sem_fundo.png",
+      "nome": "251128_131855_0000000002_&Cam2Img.GradientY_sem_fundo.png",
+      "dimensoes": {
+        "largura": 2432,
+        "altura": 2040,
+        "total_pixels": 4961280
+      },
+      "intensidade": {
+        "media": 49.40016991582817,
+        "desvio_padrao": 65.16600581216557,
+        "minimo": 0,
+        "maximo": 216,
+        "mediana": 0.0,
+        "contraste": 216
+      },
+      "distribuicao_pixels": {
+        "muito_escuros_pct": 62.1428945755934,
+        "escuros_pct": 0.9305058372033024,
+        "medios_pct": 35.955317982456144,
+        "claros_pct": 0.971281604747162,
+        "muito_claros_pct": 0.0
+      },
+      "defeitos_detectados": {
+        "bordas_pct": 0.2421350941692466,
+        "arranhoes_pct": 75.21804856811146,
+        "poros_pct": 37.61315628224974,
+        "sujeira_pct": 62.15035232843137,
+        "total_defeitos_pct": 175.22369227296178
+      },
+      "textura": {
+        "variacao_local": 59.76539121887197,
+        "gradiente_medio": 3.912875222514484,
+        "gradiente_max": 211.1492363235065,
+        "uniformidade": 0.015113501075444027,
+        "entropia": 3.507882595062256
+      }
+    },
+    {
+      "caminho": "c:\\Users\\dw\\Desktop\\Sistema Visual computacional\\Imagens Gradienty Aprovadas tst\\251128_131912_0000000003_&Cam2Img.GradientY_sem_fundo.png",
+      "nome": "251128_131912_0000000003_&Cam2Img.GradientY_sem_fundo.png",
+      "dimensoes": {
+        "largura": 2432,
+        "altura": 2040,
+        "total_pixels": 4961280
+      },
+      "intensidade": {
+        "media": 49.25745815595975,
+        "desvio_padrao": 64.2825986522423,
+        "minimo": 0,
+        "maximo": 204,
+        "mediana": 0.0,
+        "contraste": 204
+      },
+      "distribuicao_pixels": {
+        "muito_escuros_pct": 61.46994324045407,
+        "escuros_pct": 1.052047052373581,
+        "medios_pct": 36.9992219749742,
+        "claros_pct": 0.47878773219814247,
+        "muito_claros_pct": 0.0
+      },
+      "defeitos_detectados": {
+        "bordas_pct": 0.26092056888544896,
+        "arranhoes_pct": 76.48907136867905,
+        "poros_pct": 38.24956462848297,
+        "sujeira_pct": 61.48899074432405,
+        "total_defeitos_pct": 176.48854731037153
+      },
+      "textura": {
+        "variacao_local": 58.79084245496748,
+        "gradiente_medio": 3.847750782087599,
+        "gradiente_max": 190.91883092036784,
+        "uniformidade": 0.015318017674617376,
+        "entropia": 3.537900686264038
+      }
+    },
+    {
+      "caminho": "c:\\Users\\dw\\Desktop\\Sistema Visual computacional\\Imagens Gradienty Aprovadas tst\\251128_131916_0000000004_&Cam2Img.GradientY_sem_fundo.png",
+      "nome": "251128_131916_0000000004_&Cam2Img.GradientY_sem_fundo.png",
+      "dimensoes": {
+        "largura": 2432,
+        "altura": 2040,
+        "total_pixels": 4961280
+      },
+      "intensidade": {
+        "media": 49.16335361035862,
+        "desvio_padrao": 65.30747458120676,
+        "minimo": 0,
+        "maximo": 214,
+        "mediana": 0.0,
+        "contraste": 214
+      },
+      "distribuicao_pixels": {
+        "muito_escuros_pct": 62.46466637641899,
+        "escuros_pct": 0.8657846362229102,
+        "medios_pct": 35.70814386609907,
+        "claros_pct": 0.96140512125903,
+        "muito_claros_pct": 0.0
+      },
+      "defeitos_detectados": {
+        "bordas_pct": 0.2558815466976264,
+        "arranhoes_pct": 74.6241897252322,
+        "poros_pct": 37.31666021671827,
+        "sujeira_pct": 62.470511642156865,
+        "total_defeitos_pct": 174.66724313080493
+      },
+      "textura": {
+        "variacao_local": 59.17101795202119,
+        "gradiente_medio": 3.854333073267653,
+        "gradiente_max": 224.22310318073826,
+        "uniformidade": 0.015081256017001523,
+        "entropia": 3.4664697647094727
+      }
+    },
+    {
+      "caminho": "c:\\Users\\dw\\Desktop\\Sistema Visual computacional\\Imagens Gradienty Aprovadas tst\\251128_132543_0000000001_&Cam2Img.GradientY_sem_fundo.png",
+      "nome": "251128_132543_0000000001_&Cam2Img.GradientY_sem_fundo.png",
+      "dimensoes": {
+        "largura": 2432,
+        "altura": 2040,
+        "total_pixels": 4961280
+      },
+      "intensidade": {
+        "media": 50.010886505095456,
+        "desvio_padrao": 64.96209039255899,
+        "minimo": 0,
+        "maximo": 208,
+        "mediana": 0.0,
+        "contraste": 208
+      },
+      "distribuicao_pixels": {
+        "muito_escuros_pct": 61.584046858875126,
+        "escuros_pct": 0.9509642672858617,
+        "medios_pct": 36.895559210526315,
+        "claros_pct": 0.5694296633126935,
+        "muito_claros_pct": 0.0
+      },
+      "defeitos_detectados": {
+        "bordas_pct": 0.28877628353973167,
+        "arranhoes_pct": 76.22387770897832,
+        "poros_pct": 38.113652122033024,
+        "sujeira_pct": 61.60444482069144,
+        "total_defeitos_pct": 176.23075093524253
+      },
+      "textura": {
+        "variacao_local": 57.049281760605275,
+        "gradiente_medio": 3.6785733767529205,
+        "gradiente_max": 216.1157097482735,
+        "uniformidade": 0.015160223001556169,
+        "entropia": 3.5028929710388184
+      }
+    },
+    {
+      "caminho": "c:\\Users\\dw\\Desktop\\Sistema Visual computacional\\Imagens Gradienty Aprovadas tst\\251128_132548_0000000002_&Cam2Img.GradientY_sem_fundo.png",
+      "nome": "251128_132548_0000000002_&Cam2Img.GradientY_sem_fundo.png",
+      "dimensoes": {
+        "largura": 2432,
+        "altura": 2040,
+        "total_pixels": 4961280
+      },
+      "intensidade": {
+        "media": 51.38595926857585,
+        "desvio_padrao": 66.48055271872373,
+        "minimo": 0,
+        "maximo": 210,
+        "mediana": 0.0,
+        "contraste": 210
+      },
+      "distribuicao_pixels": {
+        "muito_escuros_pct": 61.33403073400413,
+        "escuros_pct": 0.9944812628998968,
+        "medios_pct": 36.631453979618165,
+        "claros_pct": 1.040034023477812,
+        "muito_claros_pct": 0.0
+      },
+      "defeitos_detectados": {
+        "bordas_pct": 0.3158459107327141,
+        "arranhoes_pct": 76.82581914344685,
+        "poros_pct": 38.4187145252838,
+        "sujeira_pct": 61.3412869259546,
+        "total_defeitos_pct": 176.90166650541795
+      },
+      "textura": {
+        "variacao_local": 59.95740344152061,
+        "gradiente_medio": 4.018557806921957,
+        "gradiente_max": 272.47018185482244,
+        "uniformidade": 0.014819084309641873,
+        "entropia": 3.563368797302246
+      }
+    },
+    {
+      "caminho": "c:\\Users\\dw\\Desktop\\Sistema Visual computacional\\Imagens Gradienty Aprovadas tst\\251128_133701_0000000001_&Cam2Img.GradientY_sem_fundo.png",
+      "nome": "251128_133701_0000000001_&Cam2Img.GradientY_sem_fundo.png",
+      "dimensoes": {
+        "largura": 2432,
+        "altura": 2040,
+        "total_pixels": 4961280
+      },
+      "intensidade": {
+        "media": 50.44110632739938,
+        "desvio_padrao": 65.29386629557087,
+        "minimo": 0,
+        "maximo": 210,
+        "mediana": 0.0,
+        "contraste": 210
+      },
+      "distribuicao_pixels": {
+        "muito_escuros_pct": 61.70875257997936,
+        "escuros_pct": 1.0223168214654283,
+        "medios_pct": 36.48888996388029,
+        "claros_pct": 0.7800406346749226,
+        "muito_claros_pct": 0.0
+      },
+      "defeitos_detectados": {
+        "bordas_pct": 0.24747645768833848,
+        "arranhoes_pct": 75.92006498323013,
+        "poros_pct": 37.962904734262125,
+        "sujeira_pct": 61.73044053147575,
+        "total_defeitos_pct": 175.86088670665634
+      },
+      "textura": {
+        "variacao_local": 59.24712052265432,
+        "gradiente_medio": 3.8959290363002963,
+        "gradiente_max": 277.0739973364516,
+        "uniformidade": 0.015084351779114906,
+        "entropia": 3.504861831665039
+      }
+    },
+    {
+      "caminho": "c:\\Users\\dw\\Desktop\\Sistema Visual computacional\\Imagens Gradienty Aprovadas tst\\251128_133706_0000000002_&Cam2Img.GradientY_sem_fundo.png",
+      "nome": "251128_133706_0000000002_&Cam2Img.GradientY_sem_fundo.png",
+      "dimensoes": {
+        "largura": 2432,
+        "altura": 2040,
+        "total_pixels": 4961280
+      },
+      "intensidade": {
+        "media": 51.53195808339783,
+        "desvio_padrao": 66.88197304481531,
+        "minimo": 0,
+        "maximo": 213,
+        "mediana": 0.0,
+        "contraste": 213
+      },
+      "distribuicao_pixels": {
+        "muito_escuros_pct": 61.5727997613519,
+        "escuros_pct": 0.9581801470588236,
+        "medios_pct": 36.29045327012384,
+        "claros_pct": 1.1785668214654283,
+        "muito_claros_pct": 0.0
+      },
+      "defeitos_detectados": {
+        "bordas_pct": 0.35341686016511864,
+        "arranhoes_pct": 76.30756578947368,
+        "poros_pct": 38.162933759029926,
+        "sujeira_pct": 61.58126531862745,
+        "total_defeitos_pct": 176.40518172729617
+      },
+      "textura": {
+        "variacao_local": 59.72743068029628,
+        "gradiente_medio": 4.0339191319822305,
+        "gradiente_max": 316.9384798348096,
+        "uniformidade": 0.014731451593780361,
+        "entropia": 3.527008056640625
+      }
+    },
+    {
+      "caminho": "c:\\Users\\dw\\Desktop\\Sistema Visual computacional\\Imagens Gradienty Aprovadas tst\\251128_150753_0000000001_&Cam2Img.GradientY_sem_fundo.png",
+      "nome": "251128_150753_0000000001_&Cam2Img.GradientY_sem_fundo.png",
+      "dimensoes": {
+        "largura": 2432,
+        "altura": 2040,
+        "total_pixels": 4961280
+      },
+      "intensidade": {
+        "media": 49.42540896704077,
+        "desvio_padrao": 64.45233153273703,
+        "minimo": 0,
+        "maximo": 214,
+        "mediana": 0.0,
+        "contraste": 214
+      },
+      "distribuicao_pixels": {
+        "muito_escuros_pct": 61.818502483230134,
+        "escuros_pct": 0.9426398026315789,
+        "medios_pct": 36.62834994195047,
+        "claros_pct": 0.6105077721878225,
+        "muito_claros_pct": 0.0
+      },
+      "defeitos_detectados": {
+        "bordas_pct": 0.2777710590815273,
+        "arranhoes_pct": 75.73079930985553,
+        "poros_pct": 37.873210139318886,
+        "sujeira_pct": 61.83801357714138,
+        "total_defeitos_pct": 175.71979408539733
+      },
+      "textura": {
+        "variacao_local": 56.27745860801192,
+        "gradiente_medio": 3.6070007822688983,
+        "gradiente_max": 299.0551788550066,
+        "uniformidade": 0.015278294547839506,
+        "entropia": 3.5205955505371094
+      }
+    },
+    {
+      "caminho": "c:\\Users\\dw\\Desktop\\Sistema Visual computacional\\Imagens Gradienty Aprovadas tst\\251128_150757_0000000002_&Cam2Img.GradientY_sem_fundo.png",
+      "nome": "251128_150757_0000000002_&Cam2Img.GradientY_sem_fundo.png",
+      "dimensoes": {
+        "largura": 2432,
+        "altura": 2040,
+        "total_pixels": 4961280
+      },
+      "intensidade": {
+        "media": 50.22246960461816,
+        "desvio_padrao": 65.10450253174473,
+        "minimo": 0,
+        "maximo": 215,
+        "mediana": 0.0,
+        "contraste": 215
+      },
+      "distribuicao_pixels": {
+        "muito_escuros_pct": 61.32215879772962,
+        "escuros_pct": 0.9842822819917441,
+        "medios_pct": 36.64114905830753,
+        "claros_pct": 1.0524098619711042,
+        "muito_claros_pct": 0.0
+      },
+      "defeitos_detectados": {
+        "bordas_pct": 0.3140520188338493,
+        "arranhoes_pct": 76.87913199819401,
+        "poros_pct": 38.44562290376677,
+        "sujeira_pct": 61.329939047987615,
+        "total_defeitos_pct": 176.96874596878223
+      },
+      "textura": {
+        "variacao_local": 56.36821107910518,
+        "gradiente_medio": 3.6460494578019262,
+        "gradiente_max": 331.00151057057127,
+        "uniformidade": 0.015127562597113255,
+        "entropia": 3.495112895965576
+      }
+    }
+  ],
+  "reprovadas": [
+    {
+      "caminho": "c:\\Users\\dw\\Desktop\\Sistema Visual computacional\\Resultados_Inspecao\\raw\\reprovada_20251204_151550_464268.png",
+      "nome": "reprovada_20251204_151550_464268.png",
+      "dimensoes": {
+        "largura": 2432,
+        "altura": 2040,
+        "total_pixels": 4961280
+      },
+      "intensidade": {
+        "media": 131.6500255982327,
+        "desvio_padrao": 22.501448751055378,
+        "minimo": 47,
+        "maximo": 226,
+        "mediana": 130.0,
+        "contraste": 179
+      },
+      "distribuicao_pixels": {
+        "muito_escuros_pct": 0.0,
+        "escuros_pct": 2.343830624355005,
+        "medios_pct": 89.15672971491229,
+        "claros_pct": 8.499318724200206,
+        "muito_claros_pct": 0.00012093653250773995
+      },
+      "defeitos_detectados": {
+        "bordas_pct": 0.5528412022703819,
+        "arranhoes_pct": 199.99947594169248,
+        "poros_pct": 99.99973797084624,
+        "sujeira_pct": 0.0,
+        "total_defeitos_pct": 300.5520551148091
+      },
+      "textura": {
+        "variacao_local": 99.0423107773625,
+        "gradiente_medio": 8.742091278477229,
+        "gradiente_max": 320.3903868720159,
+        "uniformidade": 0.04255056829018224,
+        "entropia": 6.082919120788574
+      }
+    },
+    {
+      "caminho": "c:\\Users\\dw\\Desktop\\Sistema Visual computacional\\Resultados_Inspecao\\raw\\reprovada_20251204_151552_592776.png",
+      "nome": "reprovada_20251204_151552_592776.png",
+      "dimensoes": {
+        "largura": 2432,
+        "altura": 2040,
+        "total_pixels": 4961280
+      },
+      "intensidade": {
+        "media": 130.8261448658411,
+        "desvio_padrao": 20.150339827276127,
+        "minimo": 59,
+        "maximo": 221,
+        "mediana": 130.0,
+        "contraste": 162
+      },
+      "distribuicao_pixels": {
+        "muito_escuros_pct": 0.0,
+        "escuros_pct": 1.0824021220330238,
+        "medios_pct": 95.33950915892673,
+        "claros_pct": 3.578028250773994,
+        "muito_claros_pct": 6.0468266253869976e-05
+      },
+      "defeitos_detectados": {
+        "bordas_pct": 0.5563483617131062,
+        "arranhoes_pct": 200.0,
+        "poros_pct": 100.0,
+        "sujeira_pct": 0.0,
+        "total_defeitos_pct": 300.5563483617131
+      },
+      "textura": {
+        "variacao_local": 104.94327825287043,
+        "gradiente_medio": 10.147557631898971,
+        "gradiente_max": 253.33771926027913,
+        "uniformidade": 0.04728056419738322,
+        "entropia": 6.04109001159668
+      }
+    },
+    {
+      "caminho": "c:\\Users\\dw\\Desktop\\Sistema Visual computacional\\Resultados_Inspecao\\raw\\reprovada_20251204_151553_196278.png",
+      "nome": "reprovada_20251204_151553_196278.png",
+      "dimensoes": {
+        "largura": 2432,
+        "altura": 2040,
+        "total_pixels": 4961280
+      },
+      "intensidade": {
+        "media": 132.14319832785088,
+        "desvio_padrao": 23.550817394286838,
+        "minimo": 46,
+        "maximo": 229,
+        "mediana": 130.0,
+        "contraste": 183
+      },
+      "distribuicao_pixels": {
+        "muito_escuros_pct": 0.0,
+        "escuros_pct": 2.758239809081527,
+        "medios_pct": 86.76635868163055,
+        "claros_pct": 10.474111519607842,
+        "muito_claros_pct": 0.0012899896800825593
+      },
+      "defeitos_detectados": {
+        "bordas_pct": 0.4513552954076367,
+        "arranhoes_pct": 199.9952028508772,
+        "poros_pct": 99.9975208010836,
+        "sujeira_pct": 0.0,
+        "total_defeitos_pct": 300.44407894736844
+      },
+      "textura": {
+        "variacao_local": 108.6728223583849,
+        "gradiente_medio": 11.469389151821026,
+        "gradiente_max": 300.29319006597535,
+        "uniformidade": 0.0407318413859698,
+        "entropia": 6.157940864562988
+      }
+    },
+    {
+      "caminho": "c:\\Users\\dw\\Desktop\\Sistema Visual computacional\\Resultados_Inspecao\\raw\\reprovada_20251204_151553_801803.png",
+      "nome": "reprovada_20251204_151553_801803.png",
+      "dimensoes": {
+        "largura": 2432,
+        "altura": 2040,
+        "total_pixels": 4961280
+      },
+      "intensidade": {
+        "media": 130.4368062274252,
+        "desvio_padrao": 21.20916227186131,
+        "minimo": 38,
+        "maximo": 207,
+        "mediana": 128.0,
+        "contraste": 169
+      },
+      "distribuicao_pixels": {
+        "muito_escuros_pct": 0.0,
+        "escuros_pct": 3.0410700464396285,
+        "medios_pct": 91.70724087332302,
+        "claros_pct": 5.251689080237358,
+        "muito_claros_pct": 0.0
+      },
+      "defeitos_detectados": {
+        "bordas_pct": 0.4955575980392157,
+        "arranhoes_pct": 199.98308904153768,
+        "poros_pct": 99.99149413054695,
+        "sujeira_pct": 0.0,
+        "total_defeitos_pct": 300.47014077012386
+      },
+      "textura": {
+        "variacao_local": 108.10177626112406,
+        "gradiente_medio": 11.303012300376725,
+        "gradiente_max": 266.58206991468876,
+        "uniformidade": 0.04502646195111041,
+        "entropia": 5.9822587966918945
+      }
+    },
+    {
+      "caminho": "c:\\Users\\dw\\Desktop\\Sistema Visual computacional\\Resultados_Inspecao\\raw\\reprovada_20251204_151554_326345.png",
+      "nome": "reprovada_20251204_151554_326345.png",
+      "dimensoes": {
+        "largura": 2432,
+        "altura": 2040,
+        "total_pixels": 4961280
+      },
+      "intensidade": {
+        "media": 132.49964142318112,
+        "desvio_padrao": 23.46830877284116,
+        "minimo": 45,
+        "maximo": 231,
+        "mediana": 130.0,
+        "contraste": 186
+      },
+      "distribuicao_pixels": {
+        "muito_escuros_pct": 0.0,
+        "escuros_pct": 2.5752426793085657,
+        "medios_pct": 86.3523324625903,
+        "claros_pct": 11.069905347007223,
+        "muito_claros_pct": 0.0025195110939112485
+      },
+      "defeitos_detectados": {
+        "bordas_pct": 0.5555219620743035,
+        "arranhoes_pct": 199.99413457817337,
+        "poros_pct": 99.99711767930857,
+        "sujeira_pct": 0.0,
+        "total_defeitos_pct": 300.54677421955626
+      },
+      "textura": {
+        "variacao_local": 109.32559537614232,
+        "gradiente_medio": 11.934670054894191,
+        "gradiente_max": 263.60955976595386,
+        "uniformidade": 0.04086919162594351,
+        "entropia": 6.187331199645996
+      }
+    }
+  ],
+  "comparacao": {
+    "referencias": {
+      "intensidade_media": 49.082278141931106,
+      "desvio_padrao_medio": 65.91062113368757,
+      "contraste_medio": 216.26666666666668,
+      "muito_escuros_pct": 62.77194796504127,
+      "escuros_pct": 1.6207887211902308,
+      "medios_pct": 32.69708489207086,
+      "claros_pct": 2.9101367657808734,
+      "muito_claros_pct": 4.1655916752665975e-05,
+      "bordas_pct": 0.27972284034227723,
+      "arranhoes_pct": 73.92589748344514,
+      "poros_pct": 36.96818898886308,
+      "sujeira_pct": 62.78462345738735,
+      "total_defeitos_pct": 173.9584327700378,
+      "uniformidade": 0.014953333024838233,
+      "gradiente_medio": 3.852969608096946,
+      "entropia": 3.500349760055542
+    },
+    "reprovadas": {
+      "intensidade_media": 131.51116328850622,
+      "desvio_padrao_medio": 22.17601540346416,
+      "contraste_medio": 175.8,
+      "muito_escuros_pct": 0.0,
+      "escuros_pct": 2.3601570562435503,
+      "medios_pct": 89.86443417827658,
+      "claros_pct": 7.774610584365325,
+      "muito_claros_pct": 0.0007981811145510835,
+      "bordas_pct": 0.5223248839009288,
+      "arranhoes_pct": 199.99438048245617,
+      "poros_pct": 99.99717411635707,
+      "sujeira_pct": 0.0,
+      "total_defeitos_pct": 300.5138794827142,
+      "uniformidade": 0.04329172549011784,
+      "gradiente_medio": 10.719344083493628,
+      "entropia": 6.090307998657226
+    },
+    "diferencas": {
+      "intensidade_media": {
+        "absoluta": 82.42888514657511,
+        "percentual": 167.94021848011153
+      },
+      "desvio_padrao_medio": {
+        "absoluta": -43.73460573022341,
+        "percentual": -66.35441295799019
+      },
+      "contraste_medio": {
+        "absoluta": -40.46666666666667,
+        "percentual": -18.711467324290997
+      },
+      "muito_escuros_pct": {
+        "absoluta": -62.77194796504127,
+        "percentual": -100.0
+      },
+      "escuros_pct": {
+        "absoluta": 0.7393683350533196,
+        "percentual": 45.61781096985684
+      },
+      "medios_pct": {
+        "absoluta": 57.16734928620572,
+        "percentual": 174.8392845261535
+      },
+      "claros_pct": {
+        "absoluta": 4.864473818584452,
+        "percentual": 167.1561926499071
+      },
+      "muito_claros_pct": {
+        "absoluta": 0.0007565251977984175,
+        "percentual": 1816.1290322580644
+      },
+      "bordas_pct": {
+        "absoluta": 0.24260204355865156,
+        "percentual": 86.72943663155874
+      },
+      "arranhoes_pct": {
+        "absoluta": 126.06848299901102,
+        "percentual": 170.53358469843752
+      },
+      "poros_pct": {
+        "absoluta": 63.02898512749399,
+        "percentual": 170.49519289809382
+      },
+      "sujeira_pct": {
+        "absoluta": -62.78462345738735,
+        "percentual": -100.0
+      },
+      "total_defeitos_pct": {
+        "absoluta": 126.55544671267637,
+        "percentual": 72.75039484862155
+      },
+      "uniformidade": {
+        "absoluta": 0.028338392465279603,
+        "percentual": 189.51221388708538
+      },
+      "gradiente_medio": {
+        "absoluta": 6.8663744753966816,
+        "percentual": 178.20993087947332
+      },
+      "entropia": {
+        "absoluta": 2.5899582386016844,
+        "percentual": 73.99141274843883
+      }
+    }
+  },
+  "motivos_reprova": [
+    {
+      "ranking": 1,
+      "metrica": "muito_claros_pct",
+      "diferenca_percentual": 1816.1290322580644,
+      "diferenca_absoluta": 0.0007565251977984175,
+      "nivel": "CRÍTICO"
+    },
+    {
+      "ranking": 2,
+      "metrica": "uniformidade",
+      "diferenca_percentual": 189.51221388708538,
+      "diferenca_absoluta": 0.028338392465279603,
+      "nivel": "CRÍTICO"
+    },
+    {
+      "ranking": 3,
+      "metrica": "gradiente_medio",
+      "diferenca_percentual": 178.20993087947332,
+      "diferenca_absoluta": 6.8663744753966816,
+      "nivel": "CRÍTICO"
+    },
+    {
+      "ranking": 4,
+      "metrica": "medios_pct",
+      "diferenca_percentual": 174.8392845261535,
+      "diferenca_absoluta": 57.16734928620572,
+      "nivel": "CRÍTICO"
+    },
+    {
+      "ranking": 5,
+      "metrica": "arranhoes_pct",
+      "diferenca_percentual": 170.53358469843752,
+      "diferenca_absoluta": 126.06848299901102,
+      "nivel": "CRÍTICO"
+    },
+    {
+      "ranking": 6,
+      "metrica": "poros_pct",
+      "diferenca_percentual": 170.49519289809382,
+      "diferenca_absoluta": 63.02898512749399,
+      "nivel": "CRÍTICO"
+    },
+    {
+      "ranking": 7,
+      "metrica": "intensidade_media",
+      "diferenca_percentual": 167.94021848011153,
+      "diferenca_absoluta": 82.42888514657511,
+      "nivel": "CRÍTICO"
+    },
+    {
+      "ranking": 8,
+      "metrica": "claros_pct",
+      "diferenca_percentual": 167.1561926499071,
+      "diferenca_absoluta": 4.864473818584452,
+      "nivel": "CRÍTICO"
+    },
+    {
+      "ranking": 9,
+      "metrica": "muito_escuros_pct",
+      "diferenca_percentual": -100.0,
+      "diferenca_absoluta": -62.77194796504127,
+      "nivel": "CRÍTICO"
+    },
+    {
+      "ranking": 10,
+      "metrica": "sujeira_pct",
+      "diferenca_percentual": -100.0,
+      "diferenca_absoluta": -62.78462345738735,
+      "nivel": "CRÍTICO"
+    }
+  ],
+  "conclusoes": [
+    {
+      "tipo": "CRÍTICO",
+      "mensagem": "Imagens reprovadas têm 126.56% a mais de defeitos detectados"
+    },
+    {
+      "tipo": "ALTO",
+      "mensagem": "Grande diferença de iluminação/exposição: 82.4 unidades"
+    },
+    {
+      "tipo": "CRÍTICO",
+      "mensagem": "Arranhões 126.07% acima do padrão aprovado"
+    }
+  ]
+}

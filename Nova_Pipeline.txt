@@ -1,0 +1,123 @@
+Quero que você projete e implemente, em Python, um sistema de inspeção visual em tempo real baseado apenas em imagens *GradientY* (face frontal de um mancal), usando *detecção de anomalias com autoencoder* e aprendizado totalmente automático (sem ajuste manual de limiar pelo usuário).
+
+### 1. Contexto e requisitos
+
+- Entrada em tempo real: fluxo de imagens GradientY de um mancal metálico, sempre em posição frontal semelhante.  
+- A imagem a ser analisada é *somente a GradientY*.  
+- O sistema deve:  
+  - classificar cada peça como *APROVADA* ou *REPROVADA*  
+  - gerar um mapa de calor de anomalias na região da face  
+  - possuir um modo de *aprendizado automático* baseado em peças boas (sem o usuário definir thresholds na mão).
+
+### 2. Pré‑processamento e ROI
+
+Implemente um módulo de pré‑processamento com estas etapas, em funções bem separadas e comentadas:
+
+1. Receber img_grad da câmera e garantir escala de cinza.  
+2. Remover o fundo (por exemplo, usando rembg ou outra segmentação) para isolar o mancal.  
+3. Construir uma *máscara de ROI da face*:  
+   - 1 para área do mancal, 0 para fundo.  
+   - Remover (zerar) o furo central e o furo deslocado superior (círculos/elipses em coordenadas fixas ou detecção de contornos/círculos).  
+   - Resultado: ROI cobre apenas a superfície útil da face do mancal, sem fundo e sem furos.  
+4. Calcular o bounding box da ROI, recortar a imagem GradientY e aplicar a máscara (pixels fora da ROI → 0).  
+5. Redimensionar a ROI para um tamanho fixo (por exemplo, 256×256) e normalizar para valores em $$0, 1$$.
+
+Funções sugeridas:
+
+- segment_mancal(img_grad) -> mask_mancal  
+- build_roi_mask(mask_mancal) -> mask_face_sem_furos  
+- apply_roi(img_grad, mask_roi) -> roi_tensor
+
+### 3. Modelo de anomalia (autoencoder)
+
+Implemente um *autoencoder convolucional* específico para a ROI GradientY:
+
+- Entrada: tensor 1×H×W (ROI da GradientY normalizada).  
+- Encoder: 3–4 blocos Conv2d + BatchNorm + ReLU com stride 2 para reduzir a resolução.  
+- Decoder: 3–4 blocos ConvTranspose2d + BatchNorm + ReLU até voltar a H×W, com camada final Sigmoid.  
+- Função de perda: combinação de MSE + termo baseado em SSIM na ROI, para preservar estrutura da face e ser sensível a riscos/trincas.
+
+Estrutura sugerida:
+
+- Classe GradientYAutoEncoder(nn.Module) com:  
+  - forward(x) retornando a reconstrução  
+  - compute_reconstruction_error(x) retornando  
+    - mapa de erro por pixel (ex.: MSE por pixel)  
+    - erro global (MSE médio na ROI)
+
+### 4. Modo de aprendizado automático (offline)
+
+Implemente um modo “treinar modelo” totalmente automático:
+
+1. Ler todas as imagens GradientY de um diretório de *peças boas*.  
+2. Para cada imagem:  
+   - aplicar o pré‑processamento e ROI  
+   - gerar tensores de treino para o autoencoder.  
+3. Treinar o autoencoder apenas com essas peças boas (separando treino/validação).  
+4. Após o treino, para todas as peças boas (conjunto de validação):  
+   - calcular o erro de reconstrução global na ROI  
+   - obter a distribuição desses erros (média, desvio‑padrão e percentis).  
+5. Definir automaticamente o limiar de anomalia, por exemplo:  
+   - threshold = mean_error + k * std_error (k em torno de 3–5) *ou* usar o percentil 99,5% dos erros como threshold.  
+6. Salvar em disco:  
+   - pesos do modelo (arquivo de rede)  
+   - valor de threshold  
+   - parâmetros importantes (tamanho da ROI, tipo de normalização, etc.) em um arquivo de configuração.
+
+Importante: nenhum threshold deve ser digitado pelo usuário; tudo deve ser calculado a partir das estatísticas das peças boas.
+
+### 5. Inferência em tempo real (online)
+
+Implemente o modo de inspeção em tempo real:
+
+1. Receber img_grad contínua da câmera.  
+2. Aplicar o mesmo pré‑processamento e ROI usados no treino.  
+3. Passar a ROI pelo autoencoder carregado.  
+4. Calcular:  
+   - mapa de erro de reconstrução por pixel  
+   - erro global (MSE médio na ROI).  
+5. Decisão automática:  
+   - se erro_global <= threshold → peça *APROVADA*  
+   - se erro_global > threshold → peça *REPROVADA*.  
+6. Gerar um *mapa de calor de anomalias* a partir do erro por pixel, limitado à ROI, para sobrepor à imagem GradientY.
+
+### 6. Interface e logging
+
+Implemente uma interface simples (por exemplo, com Qt ou outra toolkit) com:
+
+- janela exibindo a Gradient
+
+Fontes
+
+- Janela exibindo a imagem GradientY original.  
+- Overlay opcional do *mapa de calor de anomalias* na região da ROI.  
+- Indicação textual clara do resultado:  
+  - “APROVADA” (erro_global ≤ threshold)  
+  - “REPROVADA” (erro_global > threshold).  
+- Exibição numérica de erro_global e threshold para facilitar auditoria.
+
+No logging, para cada peça, registre pelo menos:
+
+- Timestamp ou ID da peça.  
+- Valor de erro_global.  
+- Valor atual de threshold.  
+- Decisão (APROVADA/REPROVADA).  
+- Opcional: caminho da imagem salva com o heatmap, para análise posterior.
+
+### 7. Aprendizado contínuo (opcional)
+
+Implemente uma rotina periódica de aprendizado contínuo:
+
+- Selecionar automaticamente peças inspecionadas como *claramente boas* (por exemplo, com erro_global muito abaixo do threshold, como < 0.5 * threshold).  
+- Adicionar essas imagens a um repositório de treino.  
+- Em horários ociosos (por exemplo, fora do turno), permitir:  
+  - re‑treinar o autoencoder ou fazer fine‑tuning leve com o conjunto ampliado de peças boas,  
+  - recalcular o threshold usando a mesma regra estatística do modo de aprendizado offline.  
+
+Tudo isso deve ocorrer sem o operador precisar escolher limiares na mão; a única intervenção humana é decidir quando iniciar um novo ciclo de aprendizado (por exemplo, via botão “Recalibrar com novas peças boas”).
+
+*
+
+Agora o prompt está completo; basta juntar com a parte anterior e salvar no seu .txt.
+
+Fontes

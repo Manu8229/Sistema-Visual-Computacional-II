@@ -1,0 +1,50 @@
+<annotation>
+	<folder>train</folder>
+	<filename>251029_021011_0000000001_&amp;Cam2Img.GradientY_sem_fundo.png</filename>
+	<path>C:\Users\dw\Desktop\Sistema Visual computacional\dataset_yolo\images\train\251029_021011_0000000001_&amp;Cam2Img.GradientY_sem_fundo.png</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>2432</width>
+		<height>2040</height>
+		<depth>1</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>defeito</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>988</xmin>
+			<ymin>709</ymin>
+			<xmax>1045</xmax>
+			<ymax>775</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>risco profundo</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>826</xmin>
+			<ymin>820</ymin>
+			<xmax>996</xmax>
+			<ymax>939</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>risco profundo</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>1085</xmin>
+			<ymin>1618</ymin>
+			<xmax>1132</xmax>
+			<ymax>1698</ymax>
+		</bndbox>
+	</object>
+</annotation>
